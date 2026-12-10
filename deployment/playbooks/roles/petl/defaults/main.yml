@@ -1,4 +1,4 @@
 rdp_petl_home: "{{ rdp_user_home }}/petl"
 rdp_petl_version: "3.5.0"
-rdp_petl_config_version: "1.0.0-SNAPSHOT"
+rdp_petl_config_version: "1.1.0-SNAPSHOT"
 rdp_petl_config: ""
