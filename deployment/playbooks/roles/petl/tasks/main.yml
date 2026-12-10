@@ -9,7 +9,7 @@
 
 - name: Download petl configuration if release version
   get_url:
-    url: "https://s01.oss.sonatype.org/service/local/artifact/maven/content?g=org.pih.openmrs&a=imb-etl&r=releases&c=distribution&p=zip&v={{ rdp_petl_config_version }}"
+    url: "https://openmrs.jfrog.io/artifactory/public/org/pih/openmrs/imb-etl/{{ rdp_petl_config_version }}/imb-etl-{{ rdp_petl_config_version }}-distribution.zip"
     dest: "{{ rdp_petl_home }}/configuration/imb-etl-{{ rdp_petl_config_version }}.zip"
     mode: "0755"
     owner: "{{ rdp_user }}"
@@ -18,7 +18,7 @@
 
 - name: Download petl configuration if snapshot version
   get_url:
-    url: "https://s01.oss.sonatype.org/service/local/artifact/maven/content?g=org.pih.openmrs&a=imb-etl&r=snapshots&c=distribution&p=zip&v={{ rdp_petl_config_version }}"
+    url: "https://openmrs.jfrog.io/artifactory/public/org/pih/openmrs/imb-etl/{{ rdp_petl_config_version }}/imb-etl-{{ rdp_petl_config_version }}-distribution.zip"
     dest: "{{ rdp_petl_home }}/configuration/imb-etl-{{ rdp_petl_config_version }}.zip"
     mode: "0755"
     owner: "{{ rdp_user }}"
@@ -34,7 +34,7 @@
 
 - name: Add petl binary if it is a release version
   get_url:
-    url: "https://s01.oss.sonatype.org/service/local/artifact/maven/content?g=org.pih&a=petl&r=releases&p=jar&v={{ rdp_petl_version }}"
+    url: "https://openmrs.jfrog.io/artifactory/public/org/pih/petl/{{ rdp_petl_version }}/petl-{{ rdp_petl_version }}.jar"
     dest: "{{ rdp_petl_home }}/petl-{{ rdp_petl_version }}.jar"
     mode: "0755"
     owner: "{{ rdp_user }}"
@@ -43,7 +43,7 @@
 
 - name: Add petl binary if it is a snapshot version
   get_url:
-    url: "https://s01.oss.sonatype.org/service/local/artifact/maven/content?g=org.pih&a=petl&r=snapshots&p=jar&v={{ rdp_petl_version }}"
+    url: "https://openmrs.jfrog.io/artifactory/public/org/pih/petl/{{ rdp_petl_version }}/petl-{{ rdp_petl_version }}.jar"
     dest: "{{ rdp_petl_home }}/petl-{{ rdp_petl_version }}.jar"
     mode: "0755"
     owner: "{{ rdp_user }}"
